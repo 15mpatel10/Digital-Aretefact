@@ -1,0 +1,94 @@
+import java.util.Scanner;
+public class Main 
+{
+    public static void main(String[] args)
+    {
+        Scanner scanner = new Scanner (System.in);
+
+        //controls whether the app is running
+        boolean running = true;
+
+        //continue displaying the menu until user exits
+        while (running==true);
+
+        System.out.println();
+        System.out.println("=======================");
+        System.out.println("STAFF HOURS CALCULATOR");
+        System.out.println("=======================");
+
+        System.out.println("1. CALCULATE WORKING HOURS");
+        System.out.println("2. EXIT");
+
+        System.out.println("PLEASE SELECT FROM THE MENUE: ");
+
+        int select = scanner.nextInt();
+
+        //Decide what happens depending on the users selection
+        switch (select)
+        {
+            case 1:
+
+            //Collect employee information
+            scanner.nextLine();
+
+            System.out.println("Enter Employee Name: ");
+            String employeeName = scanner.nextLine();
+
+            System.out.println("Enter Contracted Hours: ");
+            double contractedHours = scanner.nextDouble();
+
+            System.out.println("Enter Hours Worked: ");
+            double hoursWorked = scanner.nextDouble();
+
+            //Display employee information
+            System.out.println();
+            System.out.println("=====EMPLOYEE DETAILS=====");
+
+            System.out.println("Employee Name: " + employeeName);
+            System.out.println("Contracted Hours: " + contractedHours);
+            System.out.println("Hours Worked: " + hoursWorked);
+
+            //Calculate difference in working hours
+            if (hoursWorked > contractedHours)
+            {
+                double overtimeHours = hoursWorked - contractedHours;
+
+                System.out.println("Overtime Hours: " + overtimeHours);
+                System.out.println("STATUS: OVERTIME RECORDED");
+            }
+            else if (hoursWorked < contractedHours)
+            {
+                double hoursBelowContract = contractedHours - hoursWorked;
+                
+                System.out.println("Hours Below Contract: " + hoursBelowContract);
+                System.out.println("STATUS: BELOW CONTRACTED HOURS");
+            }
+            else
+            {
+                System.out.println("Overtime Hours: 0");
+                System.out.println("Hours Below Contract: 0");
+                System.out.println("STATUS: CONTRACTED HOURS ACHIEVED");
+            }
+
+            break;
+
+            case 2:
+
+            //Stop the application
+            running = false;
+
+            System.out.println("Thank you for using the Staff Hours Calculator")
+
+
+
+
+
+
+
+        }
+
+
+
+
+    }
+}
