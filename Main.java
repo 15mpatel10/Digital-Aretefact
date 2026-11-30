@@ -9,8 +9,8 @@ public class Main
         boolean running = true;
 
         //continue displaying the menu until user exits
-        while (running==true);
-
+        while (running==true)
+        {
         System.out.println();
         System.out.println("=======================");
         System.out.println("STAFF HOURS CALCULATOR");
@@ -19,7 +19,7 @@ public class Main
         System.out.println("1. CALCULATE WORKING HOURS");
         System.out.println("2. EXIT");
 
-        System.out.println("PLEASE SELECT FROM THE MENUE: ");
+        System.out.println("PLEASE SELECT FROM THE MENU: ");
 
         int select = scanner.nextInt();
 
@@ -77,18 +77,17 @@ public class Main
             //Stop the application
             running = false;
 
-            System.out.println("Thank you for using the Staff Hours Calculator")
+            System.out.println("Thank you for using the Staff Hours Calculator");
 
+            break;
 
-
-
-
-
-
+            default:
+                System.out.println("Invalid Selection, Please choose 1 or 2");
+            break;
         }
+    }
 
-
-
+    scanner.close();
 
     }
 }
