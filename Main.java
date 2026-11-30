@@ -85,9 +85,10 @@ public class Main
                 System.out.println("Invalid Selection, Please choose 1 or 2");
             break;
         }
-    }
+    }//end of while loop
 
     scanner.close();
 
-    }
-}
+    }//end of main method
+    
+}//end of main class
