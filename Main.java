@@ -11,15 +11,7 @@ public class Main
         //continue displaying the menu until user exits
         while (running==true)
         {
-        System.out.println();
-        System.out.println("=======================");
-        System.out.println("STAFF HOURS CALCULATOR");
-        System.out.println("=======================");
-
-        System.out.println("1. CALCULATE WORKING HOURS");
-        System.out.println("2. EXIT");
-
-        System.out.println("PLEASE SELECT FROM THE MENU: ");
+            displayMenu();
 
         int select = scanner.nextInt();
 
@@ -90,5 +82,22 @@ public class Main
     scanner.close();
 
     }//end of main method
-    
+
+    //display main menu
+
+    public static void displayMenu()
+
+{
+        System.out.println();
+        System.out.println("=======================");
+        System.out.println("STAFF HOURS CALCULATOR");
+        System.out.println("=======================");
+
+        System.out.println("1. CALCULATE WORKING HOURS");
+        System.out.println("2. EXIT");
+
+        System.out.println("PLEASE SELECT FROM THE MENU: ");
+
+}
+
 }//end of main class
