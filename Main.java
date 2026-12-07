@@ -46,18 +46,19 @@ public class Main
             System.out.println("Contracted Hours: " + employee.getContractedHours());
             System.out.println("Hours Worked: " + hoursWorked);
 
-            //Calculate difference in working hours
-            if (hoursWorked > contractedHours)
-            {
-                double overtimeHours = hoursWorked - contractedHours;
+            //Calculate employee hours based on input from user
+            double overtimeHours = calculator.calculateOvertime(contractedHours, hoursWorked);
+            double hoursBelowContract = calculator.calculateHoursBelowContract(contractedHours, hoursWorked);
 
+
+            // Display the results based on input from the user
+            if (overtimeHours > 0)
+            {
                 System.out.println("Overtime Hours: " + overtimeHours);
                 System.out.println("STATUS: OVERTIME RECORDED");
             }
-            else if (hoursWorked < contractedHours)
+            else if (hoursBelowContract > 0)
             {
-                double hoursBelowContract = contractedHours - hoursWorked;
-                
                 System.out.println("Hours Below Contract: " + hoursBelowContract);
                 System.out.println("STATUS: BELOW CONTRACTED HOURS");
             }
