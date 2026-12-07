@@ -42,8 +42,8 @@ public class Main
             System.out.println();
             System.out.println("=====EMPLOYEE DETAILS=====");
 
-            System.out.println("Employee Name: " + employeeName);
-            System.out.println("Contracted Hours: " + contractedHours);
+            System.out.println("Employee Name: " + employee.getEmployeeName());
+            System.out.println("Contracted Hours: " + employee.getContractedHours());
             System.out.println("Hours Worked: " + hoursWorked);
 
             //Calculate difference in working hours
