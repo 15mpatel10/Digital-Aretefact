@@ -5,6 +5,9 @@ public class Main
     {
         Scanner scanner = new Scanner (System.in);
 
+        //create calculator to work out employee hours
+        HoursCalculator calculator = new HoursCalculator();
+
         //controls whether the app is running
         boolean running = true;
 
