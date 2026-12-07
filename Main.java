@@ -35,6 +35,9 @@ public class Main
             System.out.println("Enter Hours Worked: ");
             double hoursWorked = scanner.nextDouble();
 
+            //Create employee based on input from user
+            Employee employee = new Employee(employeeName, contractedHours, hoursWorked);
+
             //Display employee information
             System.out.println();
             System.out.println("=====EMPLOYEE DETAILS=====");
