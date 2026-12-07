@@ -8,6 +8,12 @@ public class Main
         //create calculator to work out employee hours
         HoursCalculator calculator = new HoursCalculator();
 
+        //Store Employee Records
+        Employee[] employees = new Employee[10];
+
+        //Count number of empolyees added
+        int employeeCount = 0;
+
         //controls whether the app is running
         boolean running = true;
 
@@ -37,6 +43,20 @@ public class Main
 
             //Create employee based on input from user
             Employee employee = new Employee(employeeName, contractedHours, hoursWorked);
+
+            //Save employee details in the array
+            if (employeeCount < employees.length)
+            {
+                employees[employeeCount] = employee;
+                employeeCount++;
+
+                System.out.println("Employee saved successfully.");
+            }
+            else
+            {
+                System.out.println("Employee list is full. Cannot save more employees.");
+            }
+
 
             //Display employee information
             System.out.println();
