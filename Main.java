@@ -92,6 +92,21 @@ public class Main
             break;
 
             case 2:
+            //Display employee records when user selects option 2
+            System.out.println();
+            System.out.println("===== RECORD OF ALL EMPLOYEES=====");
+
+            for (int i = 0; i < employeeCount; i++)
+
+            {
+                System.out.println("Employee Name: " + employees[i].getEmployeeName());
+                System.out.println("Contracted Hours: " + employees[i].getContractedHours());
+                System.out.println("Hours Worked: " + employees[i].getHoursWorked());
+            }
+
+            break;
+
+            case 3:
 
             //Stop the application
             running = false;
@@ -121,7 +136,8 @@ public class Main
         System.out.println("=======================");
 
         System.out.println("1. CALCULATE WORKING HOURS");
-        System.out.println("2. EXIT");
+        System.out.println("2. VIEW ALL EMPLOYEES");
+        System.out.println("3. EXIT");
 
         System.out.println("PLEASE SELECT FROM THE MENU: ");
 
