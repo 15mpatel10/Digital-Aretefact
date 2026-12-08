@@ -36,9 +36,9 @@ public class Employee {
     }
     
     // Changes contracted hours
-    public void setContractedHours(double employeeName)
+    public void setContractedHours(double contractedHours)
     {
-        this.employeeName = contractedHours;
+        this.contractedHours = contractedHours;
     }
 
     // Changes hours worked

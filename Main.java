@@ -35,12 +35,44 @@ public class Main
             System.out.println("Enter Employee Name: ");
             String employeeName = scanner.nextLine();
 
+            //Check that the input for employees name is valid
+            while (employeeName.equals(""))
+
+                {
+                    System.out.println("Employee name cannot be empty. Please enter employee name.");
+                    employeeName = scanner.nextLine();
+                }
+            
+            //Collect employee contracted hours
             System.out.println("Enter Contracted Hours: ");
             double contractedHours = scanner.nextDouble();
 
+            //Check input is not negative for contracted hours
+            while (contractedHours < 0)
+            {
+                System.out.println("Contracted hours cannot be negative. Please enter contracted hours.");
+                contractedHours = scanner.nextDouble();
+            }
+
+            //Check input is not 0
+            while (contractedHours == 0)
+            {
+                System.out.println("Contracted hours cannot be 0. Please enter contracted hours.");
+                contractedHours = scanner.nextDouble();
+
+            }
+
+            //Collect employee hours worked
             System.out.println("Enter Hours Worked: ");
             double hoursWorked = scanner.nextDouble();
 
+             //Check input is not negative for hours worked
+             while (hoursWorked < 0)
+             {
+                 System.out.println("Hours worked cannot be negative. Please enter hours worked.");
+                 hoursWorked = scanner.nextDouble();
+             }
+           
             //Create employee based on input from user
             Employee employee = new Employee(employeeName, contractedHours, hoursWorked);
 
